@@ -1,0 +1,114 @@
+{
+  "capturedAt": "1970-01-01T00:00:00.000Z",
+  "source": "sanitized-example",
+  "note": "Placeholder values only. Run python -m dv8.capture on your own Chrome. Do not ship this file as a real device profile.",
+  "navigator": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "appVersion": "5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "platform": "Win32",
+    "vendor": "Google Inc.",
+    "language": "en-US",
+    "languages": ["en-US", "en"],
+    "hardwareConcurrency": 8,
+    "deviceMemory": 8,
+    "maxTouchPoints": 0,
+    "webdriver": false,
+    "cookieEnabled": true,
+    "onLine": true,
+    "pdfViewerEnabled": true,
+    "plugins": ["PDF Viewer", "Chrome PDF Viewer"],
+    "userAgentData": {
+      "brands": [
+        { "brand": "Not.A/Brand", "version": "8" },
+        { "brand": "Chromium", "version": "120" },
+        { "brand": "Google Chrome", "version": "120" }
+      ],
+      "mobile": false,
+      "platform": "Windows"
+    }
+  },
+  "screen": {
+    "width": 1920,
+    "height": 1080,
+    "availWidth": 1920,
+    "availHeight": 1040,
+    "colorDepth": 24,
+    "pixelDepth": 24,
+    "availLeft": 0,
+    "availTop": 0
+  },
+  "window": {
+    "innerWidth": 1280,
+    "innerHeight": 720,
+    "outerWidth": 1296,
+    "outerHeight": 800,
+    "devicePixelRatio": 1
+  },
+  "intl": {
+    "collator": { "locale": "en-US", "collation": "default" },
+    "dateTimeFormat": { "locale": "en-US", "timeZone": "UTC", "calendar": "gregory", "numberingSystem": "latn" },
+    "numberFormat": { "locale": "en-US", "numberingSystem": "latn" }
+  },
+  "voices": [
+    { "name": "Microsoft Example", "lang": "en-US", "localService": true, "default": true }
+  ],
+  "memory": {
+    "jsHeapSizeLimit": 4294967296,
+    "totalJSHeapSize": 20000000,
+    "usedJSHeapSize": 10000000
+  },
+  "webgl": {
+    "type": "webgl",
+    "params": {
+      "VENDOR": "WebKit",
+      "RENDERER": "WebKit WebGL",
+      "VERSION": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "SHADING_LANGUAGE_VERSION": "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium)",
+      "UNMASKED_VENDOR": "Google Inc. (Example GPU)",
+      "UNMASKED_RENDERER": "ANGLE (Example, Example GPU Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "MAX_TEXTURE_SIZE": 16384,
+      "MAX_CUBE_MAP_TEXTURE_SIZE": 16384,
+      "MAX_RENDERBUFFER_SIZE": 16384,
+      "MAX_VIEWPORT_DIMS": [32767, 32767]
+    },
+    "extensions": [
+      "WEBGL_debug_renderer_info",
+      "EXT_texture_filter_anisotropic",
+      "OES_texture_float"
+    ]
+  },
+  "webgl2": {
+    "type": "webgl2",
+    "params": {
+      "VENDOR": "WebKit",
+      "RENDERER": "WebKit WebGL",
+      "VERSION": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "SHADING_LANGUAGE_VERSION": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+      "UNMASKED_VENDOR": "Google Inc. (Example GPU)",
+      "UNMASKED_RENDERER": "ANGLE (Example, Example GPU Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "extensions": ["WEBGL_debug_renderer_info"]
+  },
+  "canvas": {
+    "samples": [
+      {
+        "width": 20,
+        "height": 20,
+        "length": 22,
+        "toDataURL": "data:image/png;base64,PLACEHOLDER_20x20"
+      },
+      {
+        "width": 300,
+        "height": 150,
+        "length": 24,
+        "toDataURL": "data:image/png;base64,PLACEHOLDER_300x150"
+      }
+    ],
+    "getImageData2x2": [0, 0, 0, 255, 0, 0, 0, 255, 0, 0, 0, 255, 255, 255, 255, 255]
+  },
+  "fonts": {
+    "16px monospace": { "mwmwmwmwlli": 88, "A": 10, "0": 10 },
+    "16px sans-serif": { "mwmwmwmwlli": 100, "A": 11, "0": 10 },
+    "16px Arial": { "mwmwmwmwlli": 110, "A": 11, "0": 10 }
+  }
+}

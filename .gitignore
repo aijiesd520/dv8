@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+*.json
+!examples/example-profile.json
+sandbox_patch.js
+my-profile.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

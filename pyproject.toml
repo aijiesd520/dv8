@@ -1,0 +1,15 @@
+[project]
+name = "dv8"
+version = "0.1.0"
+description = "Capture a real Chrome environment over CDP and emit a sandbox alignment patch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "dv8 contributors" }]
+dependencies = ["websocket-client>=1.6.0"]
+
+[project.urls]
+Homepage = "https://github.com/aijiesd520/dv8"
+
+[tool.setuptools.packages.find]
+include = ["dv8*"]
